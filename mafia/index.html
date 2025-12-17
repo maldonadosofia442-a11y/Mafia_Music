@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mafia Music</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="menu">
+        <div class="hamburguesa" id="hamburguesa">☰</div>
+
+        <ul id="menuLinks">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#biografia">Biografía</a></li>
+            <li><a href="#musica">Música</a></li>
+            <li><a href="#album">Álbum</a></li>
+        </ul>
+    </nav>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header id="inicio">
+        <h1>Latin Mafia y sus inicios</h1>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- SECCIÓN BIOGRAFÍA -->
+        <section id="biografia">
+            <p>
+                La música de Latin Mafia es una mezcla de reggaetón, trap y otros géneros urbanos. 
+                Su inspiración proviene de la cultura urbana y las experiencias personales de sus integrantes.
+            </p>
+
+            <p>
+                Latin Mafia es un grupo de tres hermanos: Mike y los gemelos Miltón y Emilio, 
+                originarios de Monterrey, Nuevo León, México. Mike inició su carrera musical a la edad de 13 años, 
+                donde se llamaba "Lvtin Mafia", pero no funcionó; posteriormente inició con sus hermanos. 
+                Siempre estuvieron cerca de la música, desde pequeños estuvieron en una escuela de música, 
+                donde se dieron cuenta de las habilidades que cada uno poseía.
+            </p>
+
+            <p>
+                A partir del 2020 iniciaron a publicar videos en la plataforma de TikTok, 
+                principalmente de humor, pero posteriormente lo mezclaron con su música. 
+                Gracias a la pandemia aprovecharon las tendencias, lo cual logró sostenerlos.
+            </p>
+
+            <figure>
+                <img itemprop="image" style="display:block; margin-left:auto; margin-right:auto;" 
+                     src="imagenes/imag1.jpeg" alt="Latin Mafia en sus inicios" width="300" height="200">
+            </figure>
+        </section>
+
+        <!-- SECCIÓN MÚSICA -->
+        <section id="musica">
+            <h2>Primer éxito</h2>
+
+            <p>
+                Su primer éxito fue <strong><em>"Julieta"</em></strong>, la cual primero se viralizó en Europa y España 
+                antes que en México.
+            </p>
+
+            <figure>
+                <img itemprop="image" style="display:block; margin-left:auto; margin-right:auto;" 
+                     src="imagenes/julieta.jpg" alt="Portada de Julieta" width="300" height="200">
+            </figure>
+
+            <button onclick="window.location.href = 'https://www.youtube.com/watch?v=nRZuVbSO1D8&list=RDnRZuVbSO1D8&start_radio=1'">
+                Julieta
+            </button>
+
+            <p>
+                Sus temas más conocidos son: 
+                <strong><em>"Julieta"</em></strong>, 
+                <strong><em>"Sal Rosa"</em></strong>, 
+                <strong><em>"Flores"</em></strong>, 
+                <strong><em>"No Digas Nada"</em></strong>. 
+                Cada una de sus canciones es compuesta inicialmente por una melodía, 
+                y posteriormente escriben la letra de la canción. 
+                Cabe mencionar que, para que sea lanzada, debe gustarle a los tres; de lo contrario, no sale.
+            </p>
+
+            <button onclick="window.location.href = 'https://youtu.be/ikb5B4SKrss?si=jtiybCKSKmeD3A8M'">
+                Sal Rosa
+            </button>
+            <button onclick="window.location.href = 'https://youtu.be/1oOoOJDbhXQ?si=VaLEiEDbR11KUm57'">
+                Flores
+            </button>
+            <button onclick="window.location.href = 'https://youtu.be/9G9WhNiEqMs?si=SiFQay9Inkn9DJQC'">
+                No Digas Nada
+            </button>
+        </section>
+
+        <!-- SECCIÓN ÁLBUM -->
+        <section id="album">
+            <h2>Primer álbum</h2>
+
+            <figure>
+                <img itemprop="image" style="display:block; margin-left:auto; margin-right:auto;" 
+                     src="imagenes/album.jpg" alt="Portada del álbum Todos los días todo el día" width="300" height="200">
+            </figure>
+
+            <p>
+                <strong><em>"Todos los días todo el día"</em></strong> fue su primer álbum, 
+                lanzado el 24 de octubre de 2024 bajo el sello de Rimas. 
+                El álbum está compuesto por once piezas musicales. 
+                Canciones las cuales están profundamente ligadas a lo emocional; 
+                este álbum destaca por ser como un diario abierto, abordando sentimientos como la ansiedad, 
+                el deseo, la culpa, la confusión y la vulnerabilidad. 
+                En el plano sonoro, el álbum expande el sonido del trío hacia territorios más alternativos: 
+                capas de sintetizadores, atmósferas cinematográficas, elementos del R&B, pop experimental 
+                y momentos minimalistas.
+            </p>
+
+            <blockquote>
+                <q>
+                    <strong>
+                        Todo el tiempo estamos cambiando. No somos las mismas personas que éramos ayer, 
+                        ni las mismas que probablemente seremos mañana. En este proyecto tomamos todo ese sentir, 
+                        puesto en música que abiertamente grita cambio, dolor, tristeza, felicidad y odio, 
+                        cosas que TODOS LOS DÍAS TODO EL DÍA podemos sentir. Con esto solo les pedimos: 
+                        déjense sentir y cuídense. Los amamos.
+                    </strong>
+                </q>
+                <br>
+                <cite>Rolling Stone</cite>
+            </blockquote>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>Mafia Music</p>
+    </footer>
+
+    <script>
+        const hamburguesa = document.getElementById("hamburguesa");
+        const menuLinks = document.getElementById("menuLinks");
+
+        hamburguesa.addEventListener("click", () => {
+            menuLinks.classList.toggle("activo");
+        });
+    </script>
+
+</body>
+
+</html>
